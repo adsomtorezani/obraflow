@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ObraFlow - Controle de Obras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">
+            <h1>🏗️ ObraFlow</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li><a href="#">Obras</a></li>
+                <li><a href="#">Relatórios</a></li>
+                <li><a href="#">Configurações</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- CARDS DE RESUMO -->
+        <section class="dashboard">
+            <h2>Resumo Geral</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Obras Ativas</h3>
+                    <p class="numero">0</p>
+                </div>
+                <div class="card">
+                    <h3>Obras Concluídas</h3>
+                    <p class="numero">0</p>
+                </div>
+                <div class="card">
+                    <h3>Orçamento Total</h3>
+                    <p class="numero">R$ 0,00</p>
+                </div>
+                <div class="card">
+                    <h3>Em Atraso</h3>
+                    <p class="numero">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LISTA DE OBRAS -->
+        <section class="obras">
+            <div class="titulo-acoes">
+                <h2>Obras Cadastradas</h2>
+                <button class="btn-novo">+ Nova Obra</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome da Obra</th>
+                        <th>Local</th>
+                        <th>Status</th>
+                        <th>Orçamento</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-obras">
+                    <tr>
+                        <td colspan="5" class="vazio">Nenhuma obra cadastrada ainda.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>© 2026 ObraFlow - Sistema de Controle de Obras | Desenvolvido por Adsom Torezani</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
